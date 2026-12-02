@@ -1,7 +1,5 @@
 <h1 align="center">Hi there 👋, Keval Pandya here</h1>
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=21&duration=2800&pause=900&color=DC1D47&center=true&vCenter=true&width=820&lines=I+turn+AI+models+into+reliable+real-time+systems;PyTorch+%E2%86%92+ONNX+%E2%86%92+TensorRT+%E2%86%92+production;Multi-camera+pipelines+on+Jetson+and+RTX;Frames+stay+on+the+GPU%2C+from+decode+to+inference" alt="I turn AI models into reliable real-time systems" /></p>
-
 <p align="center">
 <a href="https://keval-p.github.io/"><img alt="Keval Pandya portfolio" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&labelColor=000000&logo=githubpages&logoColor=DC1D47" /></a>
 <a href="https://www.linkedin.com/in/keval-pandya-ai-ml-engineer"><img alt="Keval Pandya on LinkedIn" src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&labelColor=000000&logo=linkedin&logoColor=DC1D47" /></a>
@@ -213,14 +211,6 @@ projects such as Hugging Face Transformers, Netmiko and Aravis, and answer quest
 <p align="center">
 <img height="170" src="assets/stats.svg" alt="Keval Pandya GitHub stats: commits, pull requests and repositories contributed to" />
 <img height="170" src="assets/top-langs.svg" alt="Keval Pandya most used languages" />
-</p>
-
-<h2>📫 Where to find me</h2>
-<p align="center">
-<a href="https://keval-p.github.io/"><img alt="Keval Pandya portfolio" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&labelColor=000000&logo=githubpages&logoColor=DC1D47" /></a>
-<a href="https://www.linkedin.com/in/keval-pandya-ai-ml-engineer"><img alt="Keval Pandya on LinkedIn" src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&labelColor=000000&logo=linkedin&logoColor=DC1D47" /></a>
-<a href="https://ai.stackexchange.com/users/78733/keval-pandya"><img alt="Keval Pandya on AI Stack Exchange" src="https://img.shields.io/badge/AI_Stack_Exchange-000000?style=for-the-badge&labelColor=000000&logo=stackexchange&logoColor=DC1D47" /></a>
-<a href="https://github.com/Keval-P"><img alt="Keval Pandya on GitHub" src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&labelColor=000000&logo=github&logoColor=DC1D47" /></a>
 </p>
 
 <p align="center"><a href="https://github.com/Keval-P/Keval-P/actions/workflows/profile.yml"><img src="https://github.com/Keval-P/Keval-P/actions/workflows/profile.yml/badge.svg" alt="Profile CI" /></a></p>
