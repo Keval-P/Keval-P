@@ -38,7 +38,7 @@ FastAPI, Qdrant and vLLM. I hold the NVIDIA-Certified Associate: Generative AI L
 Developer Certificate.</p>
 
 <p><b>I give back to the community.</b> I contribute fixes to open-source projects such as Hugging Face Transformers,
-Netmiko and Aravis, and I answer questions on AI Stack Exchange, where I ranked 10th by reputation in 2024.</p>
+Ultralytics, Netmiko and Aravis, and I answer questions on AI Stack Exchange, where I ranked 10th by reputation in 2024.</p>
 
 <h2>⚙️ What I do</h2>
 <ul>
@@ -220,7 +220,7 @@ Netmiko and Aravis, and I answer questions on AI Stack Exchange, where I ranked 
   <li>AI Programming with Python Nanodegree, Udacity, 2022</li>
   <li>B.E. in Information Technology, Shantilal Shah Engineering College, Bhavnagar (2019 – 2023)</li>
   <li><a href="https://ai.stackexchange.com/users/78733/keval-pandya">AI Stack Exchange</a>: <!--SE:START-->32 answers, 676 reputation<!--SE:END-->; ranked 10th by reputation on the site in 2024.</li>
-  <li>Open source: <!--OSS:START-->8 merged pull requests in 6 projects, including <a href="https://github.com/huggingface/transformers/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">huggingface/transformers</a>, <a href="https://github.com/ktbyers/netmiko/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">ktbyers/netmiko</a>, <a href="https://github.com/AravisProject/aravis/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">AravisProject/aravis</a>, <a href="https://github.com/python-cmd2/cmd2/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">python-cmd2/cmd2</a>, <a href="https://github.com/stac-utils/pystac/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">stac-utils/pystac</a>, <a href="https://github.com/rabbitmq/rabbitmq-stream-go-client/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">rabbitmq/rabbitmq-stream-go-client</a><!--OSS:END-->.</li>
+  <li>Open source: <!--OSS:START-->9 merged pull requests in 7 projects, including <a href="https://github.com/huggingface/transformers/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">huggingface/transformers</a>, <a href="https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">ultralytics/ultralytics</a>, <a href="https://github.com/ktbyers/netmiko/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">ktbyers/netmiko</a>, <a href="https://github.com/AravisProject/aravis/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">AravisProject/aravis</a>, <a href="https://github.com/python-cmd2/cmd2/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">python-cmd2/cmd2</a>, <a href="https://github.com/stac-utils/pystac/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">stac-utils/pystac</a><!--OSS:END-->.</li>
 </ul>
 
 <h2>📈 GitHub stats</h2>
