@@ -82,6 +82,7 @@ fine-tuning and LLM/RAG applications.</p>
 <img src="https://img.shields.io/badge/CNN-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
 <img src="https://img.shields.io/badge/LSTM-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
 <img src="https://img.shields.io/badge/YOLO-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
+<img src="https://img.shields.io/badge/Ultralytics-000000?style=for-the-badge&labelColor=000000&logo=ultralytics&logoColor=DC1D47" />
 <img src="https://img.shields.io/badge/Object_Detection-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
 <img src="https://img.shields.io/badge/Segmentation-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
 <img src="https://img.shields.io/badge/Object_Tracking-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
@@ -103,6 +104,7 @@ fine-tuning and LLM/RAG applications.</p>
 <img src="https://img.shields.io/badge/RAG-000000?style=for-the-badge&labelColor=000000&logo=openai&logoColor=DC1D47" />
 <img src="https://img.shields.io/badge/LangChain-000000?style=for-the-badge&labelColor=000000&logo=langchain&logoColor=DC1D47" />
 <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&labelColor=000000&logo=ollama&logoColor=DC1D47" />
+<img src="https://img.shields.io/badge/vLLM-000000?style=for-the-badge&labelColor=000000&logo=vllm&logoColor=DC1D47" />
 <img src="https://img.shields.io/badge/Embeddings-000000?style=for-the-badge&labelColor=000000&logo=huggingface&logoColor=DC1D47" />
 </div>
 
@@ -175,6 +177,7 @@ fine-tuning and LLM/RAG applications.</p>
 <img src="https://img.shields.io/badge/RTX_GPUs-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
 <img src="https://img.shields.io/badge/Axelera_AIPU-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
 <img src="https://img.shields.io/badge/Coral_Edge_TPU-000000?style=for-the-badge&labelColor=000000&logo=google&logoColor=DC1D47" />
+<img src="https://img.shields.io/badge/Sony_IMX500-000000?style=for-the-badge&labelColor=000000&logo=sony&logoColor=DC1D47" />
 </div>
 
 <h2>🎓 Certifications</h2>
@@ -195,13 +198,13 @@ fine-tuning and LLM/RAG applications.</p>
   <li>AI Programming with Python Nanodegree, Udacity, 2022</li>
   <li>B.E. in Information Technology, Shantilal Shah Engineering College, Bhavnagar (2019 – 2023)</li>
   <li><a href="https://ai.stackexchange.com/users/78733/keval-pandya">AI Stack Exchange</a>: <!--SE:START-->32 answers, 676 reputation<!--SE:END-->; ranked 10th by reputation on the site in 2024.</li>
-  <li>Open source: <a href="https://github.com/samson-wang/cython_bbox/pull/14">samson-wang/cython_bbox#14</a>, making the package build on current NumPy.</li>
+  <li>Open source: <!--OSS:START-->8 merged pull requests in 6 projects, including <a href="https://github.com/huggingface/transformers/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">huggingface/transformers</a>, <a href="https://github.com/ktbyers/netmiko/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">ktbyers/netmiko</a>, <a href="https://github.com/AravisProject/aravis/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">AravisProject/aravis</a>, <a href="https://github.com/python-cmd2/cmd2/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">python-cmd2/cmd2</a>, <a href="https://github.com/stac-utils/pystac/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">stac-utils/pystac</a>, <a href="https://github.com/rabbitmq/rabbitmq-stream-go-client/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">rabbitmq/rabbitmq-stream-go-client</a><!--OSS:END-->.</li>
 </ul>
 
 <h2>📈 GitHub stats</h2>
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Keval-P&show_icons=true&hide_rank=true&hide=stars,issues&hide_border=true&bg_color=000000&title_color=DC1D47&text_color=c9d1d9&icon_color=DC1D47" alt="Keval Pandya GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=Keval-P&layout=compact&hide_border=true&bg_color=000000&title_color=DC1D47&text_color=c9d1d9&icon_color=DC1D47" alt="Keval Pandya top languages" />
+<img height="170" src="assets/stats.svg" alt="Keval Pandya GitHub stats: commits, pull requests and repositories contributed to" />
+<img height="170" src="assets/top-langs.svg" alt="Keval Pandya most used languages" />
 </p>
 
 <h2>📫 Where to find me</h2>
@@ -213,4 +216,4 @@ fine-tuning and LLM/RAG applications.</p>
 </p>
 
 <p align="center"><a href="https://github.com/Keval-P/Keval-P/actions/workflows/profile.yml"><img src="https://github.com/Keval-P/Keval-P/actions/workflows/profile.yml/badge.svg" alt="Profile CI" /></a></p>
-<p align="center">⏰ <!--UPDATED:START-->Updated on Mon, 30 Nov 2026<!--UPDATED:END--></p>
+<p align="center">⏰ <!--UPDATED:START-->Updated on Wed, 02 Dec 2026<!--UPDATED:END--></p>
