@@ -1,5 +1,7 @@
 <h1 align="center">Hi there 👋, Keval Pandya here</h1>
 
+<p align="center"><b>AI/ML Engineer · Computer Vision · GPU Inference · Edge AI · TensorRT · DeepStream · NVIDIA Jetson</b></p>
+
 <p align="center">
 <a href="https://keval-p.github.io/"><img alt="Keval Pandya portfolio" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&labelColor=000000&logo=githubpages&logoColor=DC1D47" /></a>
 <a href="https://www.linkedin.com/in/keval-pandya-ai-ml-engineer"><img alt="Keval Pandya on LinkedIn" src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&labelColor=000000&logo=linkedin&logoColor=DC1D47" /></a>
@@ -38,152 +40,152 @@ projects such as Hugging Face Transformers, Netmiko and Aravis, and answer quest
 
 <h3>📁 Programming Languages</h3>
 <div>
-<img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/C-000000?style=for-the-badge&labelColor=000000&logo=c&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/CPP-000000?style=for-the-badge&labelColor=000000&logo=cplusplus&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Bash-000000?style=for-the-badge&labelColor=000000&logo=gnubash&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/CUDA_C++-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
+<img alt="Python" src="https://img.shields.io/badge/Python-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
+<img alt="C" src="https://img.shields.io/badge/C-000000?style=for-the-badge&labelColor=000000&logo=c&logoColor=DC1D47" />
+<img alt="C++" src="https://img.shields.io/badge/CPP-000000?style=for-the-badge&labelColor=000000&logo=cplusplus&logoColor=DC1D47" />
+<img alt="Bash" src="https://img.shields.io/badge/Bash-000000?style=for-the-badge&labelColor=000000&logo=gnubash&logoColor=DC1D47" />
+<img alt="CUDA C++" src="https://img.shields.io/badge/CUDA_C++-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
 </div>
 
 <h3>🤖 Deep Learning Frameworks</h3>
 <div>
-<img src="https://img.shields.io/badge/PyTorch-000000?style=for-the-badge&labelColor=000000&logo=pytorch&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/PyTorch-Lightning-000000?style=for-the-badge&labelColor=000000&logo=pytorchlightning&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/TensorFlow-000000?style=for-the-badge&labelColor=000000&logo=tensorflow&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/TensorFlow-Lite-000000?style=for-the-badge&labelColor=000000&logo=tensorflow&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/PaddlePaddle-000000?style=for-the-badge&labelColor=000000&logo=paddlepaddle&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/DeepSpeed-000000?style=for-the-badge&labelColor=000000&logo=deepspeed&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Unsloth-000000?style=for-the-badge&labelColor=000000&logo=unsloth&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Keras-000000?style=for-the-badge&labelColor=000000&logo=keras&logoColor=DC1D47" />
+<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-000000?style=for-the-badge&labelColor=000000&logo=pytorch&logoColor=DC1D47" />
+<img alt="PyTorch Lightning" src="https://img.shields.io/badge/PyTorch-Lightning-000000?style=for-the-badge&labelColor=000000&logo=pytorchlightning&logoColor=DC1D47" />
+<img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-000000?style=for-the-badge&labelColor=000000&logo=tensorflow&logoColor=DC1D47" />
+<img alt="TensorFlow Lite" src="https://img.shields.io/badge/TensorFlow-Lite-000000?style=for-the-badge&labelColor=000000&logo=tensorflow&logoColor=DC1D47" />
+<img alt="PaddlePaddle" src="https://img.shields.io/badge/PaddlePaddle-000000?style=for-the-badge&labelColor=000000&logo=paddlepaddle&logoColor=DC1D47" />
+<img alt="DeepSpeed" src="https://img.shields.io/badge/DeepSpeed-000000?style=for-the-badge&labelColor=000000&logo=deepspeed&logoColor=DC1D47" />
+<img alt="Unsloth" src="https://img.shields.io/badge/Unsloth-000000?style=for-the-badge&labelColor=000000&logo=unsloth&logoColor=DC1D47" />
+<img alt="Keras" src="https://img.shields.io/badge/Keras-000000?style=for-the-badge&labelColor=000000&logo=keras&logoColor=DC1D47" />
 </div>
 
 <h3>⚡ Model Optimization &amp; Inference</h3>
 <div>
-<img src="https://img.shields.io/badge/TensorRT-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Triton-000000?style=for-the-badge&labelColor=000000&logo=triton&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Numba-000000?style=for-the-badge&labelColor=000000&logo=numba&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/CuPy-000000?style=for-the-badge&labelColor=000000&logo=cupy&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/ONNX-000000?style=for-the-badge&labelColor=000000&logo=onnx&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/ONNX-Runtime-000000?style=for-the-badge&labelColor=000000&logo=onnx&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/CUDA-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/PyCUDA-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/CV--CUDA-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/TensorRT--LLM-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/cuDNN-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/cuBLAS-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/NVML-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Nsight_Systems-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Nsight_Compute-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/ONNX_Graph_Surgery-000000?style=for-the-badge&labelColor=000000&logo=onnx&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/FP16_%2F_4--bit_Quantization-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
+<img alt="TensorRT" src="https://img.shields.io/badge/TensorRT-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
+<img alt="Triton" src="https://img.shields.io/badge/Triton-000000?style=for-the-badge&labelColor=000000&logo=triton&logoColor=DC1D47" />
+<img alt="Numba" src="https://img.shields.io/badge/Numba-000000?style=for-the-badge&labelColor=000000&logo=numba&logoColor=DC1D47" />
+<img alt="CuPy" src="https://img.shields.io/badge/CuPy-000000?style=for-the-badge&labelColor=000000&logo=cupy&logoColor=DC1D47" />
+<img alt="ONNX" src="https://img.shields.io/badge/ONNX-000000?style=for-the-badge&labelColor=000000&logo=onnx&logoColor=DC1D47" />
+<img alt="ONNX Runtime" src="https://img.shields.io/badge/ONNX-Runtime-000000?style=for-the-badge&labelColor=000000&logo=onnx&logoColor=DC1D47" />
+<img alt="CUDA" src="https://img.shields.io/badge/CUDA-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
+<img alt="PyCUDA" src="https://img.shields.io/badge/PyCUDA-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
+<img alt="CV-CUDA" src="https://img.shields.io/badge/CV--CUDA-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
+<img alt="TensorRT-LLM" src="https://img.shields.io/badge/TensorRT--LLM-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
+<img alt="cuDNN" src="https://img.shields.io/badge/cuDNN-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
+<img alt="cuBLAS" src="https://img.shields.io/badge/cuBLAS-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
+<img alt="NVML" src="https://img.shields.io/badge/NVML-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
+<img alt="Nsight Systems" src="https://img.shields.io/badge/Nsight_Systems-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
+<img alt="Nsight Compute" src="https://img.shields.io/badge/Nsight_Compute-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
+<img alt="ONNX Graph Surgery" src="https://img.shields.io/badge/ONNX_Graph_Surgery-000000?style=for-the-badge&labelColor=000000&logo=onnx&logoColor=DC1D47" />
+<img alt="FP16 / 4-bit Quantization" src="https://img.shields.io/badge/FP16_%2F_4--bit_Quantization-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
 </div>
 
 <h3>👁️ Computer Vision &amp; Media</h3>
 <div>
-<img src="https://img.shields.io/badge/OpenCV-000000?style=for-the-badge&labelColor=000000&logo=opencv&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Pillow-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/DeepStream-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/GStreamer-000000?style=for-the-badge&labelColor=000000&logo=gstreamer&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/PaddleOCR-000000?style=for-the-badge&labelColor=000000&logo=paddlepaddle&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/CNN-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/LSTM-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/YOLO-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Ultralytics-000000?style=for-the-badge&labelColor=000000&logo=ultralytics&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Object_Detection-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Segmentation-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Object_Tracking-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Re--ID-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Face_Recognition-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/OCR-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Anomaly_Detection-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Optical_Flow-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
+<img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-000000?style=for-the-badge&labelColor=000000&logo=opencv&logoColor=DC1D47" />
+<img alt="Pillow" src="https://img.shields.io/badge/Pillow-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
+<img alt="DeepStream" src="https://img.shields.io/badge/DeepStream-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
+<img alt="GStreamer" src="https://img.shields.io/badge/GStreamer-000000?style=for-the-badge&labelColor=000000&logo=gstreamer&logoColor=DC1D47" />
+<img alt="PaddleOCR" src="https://img.shields.io/badge/PaddleOCR-000000?style=for-the-badge&labelColor=000000&logo=paddlepaddle&logoColor=DC1D47" />
+<img alt="CNN" src="https://img.shields.io/badge/CNN-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
+<img alt="LSTM" src="https://img.shields.io/badge/LSTM-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
+<img alt="YOLO" src="https://img.shields.io/badge/YOLO-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
+<img alt="Ultralytics" src="https://img.shields.io/badge/Ultralytics-000000?style=for-the-badge&labelColor=000000&logo=ultralytics&logoColor=DC1D47" />
+<img alt="Object Detection" src="https://img.shields.io/badge/Object_Detection-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
+<img alt="Segmentation" src="https://img.shields.io/badge/Segmentation-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
+<img alt="Object Tracking" src="https://img.shields.io/badge/Object_Tracking-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
+<img alt="Re-ID" src="https://img.shields.io/badge/Re--ID-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
+<img alt="Face Recognition" src="https://img.shields.io/badge/Face_Recognition-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
+<img alt="OCR" src="https://img.shields.io/badge/OCR-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
+<img alt="Anomaly Detection" src="https://img.shields.io/badge/Anomaly_Detection-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
+<img alt="Optical Flow" src="https://img.shields.io/badge/Optical_Flow-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
 </div>
 
 <h3>💬 NLP &amp; LLM</h3>
 <div>
-<img src="https://img.shields.io/badge/HuggingFace-000000?style=for-the-badge&labelColor=000000&logo=huggingface&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Transformers-000000?style=for-the-badge&labelColor=000000&logo=huggingface&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/NLTK-000000?style=for-the-badge&labelColor=000000&logo=nltk&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/NLP-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/LLM-000000?style=for-the-badge&labelColor=000000&logo=openai&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/VLM-000000?style=for-the-badge&labelColor=000000&logo=openai&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/RAG-000000?style=for-the-badge&labelColor=000000&logo=openai&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/LangChain-000000?style=for-the-badge&labelColor=000000&logo=langchain&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&labelColor=000000&logo=ollama&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/vLLM-000000?style=for-the-badge&labelColor=000000&logo=vllm&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Embeddings-000000?style=for-the-badge&labelColor=000000&logo=huggingface&logoColor=DC1D47" />
+<img alt="HuggingFace" src="https://img.shields.io/badge/HuggingFace-000000?style=for-the-badge&labelColor=000000&logo=huggingface&logoColor=DC1D47" />
+<img alt="Transformers" src="https://img.shields.io/badge/Transformers-000000?style=for-the-badge&labelColor=000000&logo=huggingface&logoColor=DC1D47" />
+<img alt="NLTK" src="https://img.shields.io/badge/NLTK-000000?style=for-the-badge&labelColor=000000&logo=nltk&logoColor=DC1D47" />
+<img alt="NLP" src="https://img.shields.io/badge/NLP-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
+<img alt="LLM" src="https://img.shields.io/badge/LLM-000000?style=for-the-badge&labelColor=000000&logo=openai&logoColor=DC1D47" />
+<img alt="VLM" src="https://img.shields.io/badge/VLM-000000?style=for-the-badge&labelColor=000000&logo=openai&logoColor=DC1D47" />
+<img alt="RAG" src="https://img.shields.io/badge/RAG-000000?style=for-the-badge&labelColor=000000&logo=openai&logoColor=DC1D47" />
+<img alt="LangChain" src="https://img.shields.io/badge/LangChain-000000?style=for-the-badge&labelColor=000000&logo=langchain&logoColor=DC1D47" />
+<img alt="Ollama" src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&labelColor=000000&logo=ollama&logoColor=DC1D47" />
+<img alt="vLLM" src="https://img.shields.io/badge/vLLM-000000?style=for-the-badge&labelColor=000000&logo=vllm&logoColor=DC1D47" />
+<img alt="Embeddings" src="https://img.shields.io/badge/Embeddings-000000?style=for-the-badge&labelColor=000000&logo=huggingface&logoColor=DC1D47" />
 </div>
 
 <h3>📊 Data Science &amp; Numerical Computing</h3>
 <div>
-<img src="https://img.shields.io/badge/NumPy-000000?style=for-the-badge&labelColor=000000&logo=numpy&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Scikit-Learn-000000?style=for-the-badge&labelColor=000000&logo=scikit-learn&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Matplotlib-000000?style=for-the-badge&labelColor=000000&logo=plotly&logoColor=DC1D47" />
+<img alt="NumPy" src="https://img.shields.io/badge/NumPy-000000?style=for-the-badge&labelColor=000000&logo=numpy&logoColor=DC1D47" />
+<img alt="Scikit Learn" src="https://img.shields.io/badge/Scikit-Learn-000000?style=for-the-badge&labelColor=000000&logo=scikit-learn&logoColor=DC1D47" />
+<img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-000000?style=for-the-badge&labelColor=000000&logo=plotly&logoColor=DC1D47" />
 </div>
 
 <h3>🌐 Python Frameworks</h3>
 <div>
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&labelColor=000000&logo=flask&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&labelColor=000000&logo=fastapi&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Streamlit-000000?style=for-the-badge&labelColor=000000&logo=streamlit&logoColor=DC1D47" />
+<img alt="Flask" src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&labelColor=000000&logo=flask&logoColor=DC1D47" />
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&labelColor=000000&logo=fastapi&logoColor=DC1D47" />
+<img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-000000?style=for-the-badge&labelColor=000000&logo=streamlit&logoColor=DC1D47" />
 </div>
 
 <h3>🗄️ Databases</h3>
 <div>
-<img src="https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&labelColor=000000&logo=mongodb&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Qdrant-000000?style=for-the-badge&labelColor=000000&logo=qdrant&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Redis-000000?style=for-the-badge&labelColor=000000&logo=redis&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/SQLite-000000?style=for-the-badge&labelColor=000000&logo=sqlite&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge&labelColor=000000&logo=mysql&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/FAISS-000000?style=for-the-badge&labelColor=000000&logo=meta&logoColor=DC1D47" />
+<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&labelColor=000000&logo=mongodb&logoColor=DC1D47" />
+<img alt="Qdrant" src="https://img.shields.io/badge/Qdrant-000000?style=for-the-badge&labelColor=000000&logo=qdrant&logoColor=DC1D47" />
+<img alt="Redis" src="https://img.shields.io/badge/Redis-000000?style=for-the-badge&labelColor=000000&logo=redis&logoColor=DC1D47" />
+<img alt="SQLite" src="https://img.shields.io/badge/SQLite-000000?style=for-the-badge&labelColor=000000&logo=sqlite&logoColor=DC1D47" />
+<img alt="SQL" src="https://img.shields.io/badge/SQL-000000?style=for-the-badge&labelColor=000000&logo=mysql&logoColor=DC1D47" />
+<img alt="FAISS" src="https://img.shields.io/badge/FAISS-000000?style=for-the-badge&labelColor=000000&logo=meta&logoColor=DC1D47" />
 </div>
 
 <h3>📦 Messaging</h3>
 <div>
-<img src="https://img.shields.io/badge/RabbitMQ-000000?style=for-the-badge&labelColor=000000&logo=rabbitmq&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Kafka-000000?style=for-the-badge&labelColor=000000&logo=apachekafka&logoColor=DC1D47" />
+<img alt="RabbitMQ" src="https://img.shields.io/badge/RabbitMQ-000000?style=for-the-badge&labelColor=000000&logo=rabbitmq&logoColor=DC1D47" />
+<img alt="Kafka" src="https://img.shields.io/badge/Kafka-000000?style=for-the-badge&labelColor=000000&logo=apachekafka&logoColor=DC1D47" />
 </div>
 
 <h3>🔧 CI/CD &amp; Version Control</h3>
 <div>
-<img src="https://img.shields.io/badge/Github-000000?style=for-the-badge&labelColor=000000&logo=github&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Github-Actions-000000?style=for-the-badge&labelColor=000000&logo=github-actions&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Github-CI-000000?style=for-the-badge&labelColor=000000&logo=github-actions&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&labelColor=000000&logo=git&logoColor=DC1D47" />
+<img alt="Github" src="https://img.shields.io/badge/Github-000000?style=for-the-badge&labelColor=000000&logo=github&logoColor=DC1D47" />
+<img alt="Github Actions" src="https://img.shields.io/badge/Github-Actions-000000?style=for-the-badge&labelColor=000000&logo=github-actions&logoColor=DC1D47" />
+<img alt="Github CI" src="https://img.shields.io/badge/Github-CI-000000?style=for-the-badge&labelColor=000000&logo=github-actions&logoColor=DC1D47" />
+<img alt="Git" src="https://img.shields.io/badge/Git-000000?style=for-the-badge&labelColor=000000&logo=git&logoColor=DC1D47" />
 </div>
 
 <h3>💻 DevOps &amp; Tools</h3>
 <div>
-<img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&labelColor=000000&logo=docker&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Docker-Compose-000000?style=for-the-badge&labelColor=000000&logo=docker&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Kubernetes-000000?style=for-the-badge&labelColor=000000&logo=kubernetes&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&labelColor=000000&logo=linux&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/MLflow-000000?style=for-the-badge&labelColor=000000&logo=mlflow&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Weights_%26_Biases-000000?style=for-the-badge&labelColor=000000&logo=weightsandbiases&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/CMake-000000?style=for-the-badge&labelColor=000000&logo=cmake&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/pytest-000000?style=for-the-badge&labelColor=000000&logo=pytest&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/NVIDIA_GPU_Operator-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/JetPack-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
+<img alt="Docker" src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&labelColor=000000&logo=docker&logoColor=DC1D47" />
+<img alt="Docker Compose" src="https://img.shields.io/badge/Docker-Compose-000000?style=for-the-badge&labelColor=000000&logo=docker&logoColor=DC1D47" />
+<img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-000000?style=for-the-badge&labelColor=000000&logo=kubernetes&logoColor=DC1D47" />
+<img alt="Linux" src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&labelColor=000000&logo=linux&logoColor=DC1D47" />
+<img alt="MLflow" src="https://img.shields.io/badge/MLflow-000000?style=for-the-badge&labelColor=000000&logo=mlflow&logoColor=DC1D47" />
+<img alt="Weights &amp; Biases" src="https://img.shields.io/badge/Weights_%26_Biases-000000?style=for-the-badge&labelColor=000000&logo=weightsandbiases&logoColor=DC1D47" />
+<img alt="CMake" src="https://img.shields.io/badge/CMake-000000?style=for-the-badge&labelColor=000000&logo=cmake&logoColor=DC1D47" />
+<img alt="pytest" src="https://img.shields.io/badge/pytest-000000?style=for-the-badge&labelColor=000000&logo=pytest&logoColor=DC1D47" />
+<img alt="NVIDIA GPU Operator" src="https://img.shields.io/badge/NVIDIA_GPU_Operator-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
+<img alt="JetPack" src="https://img.shields.io/badge/JetPack-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
 </div>
 
 <h3>☁️ Cloud Providers</h3>
 <div>
-<img src="https://img.shields.io/badge/AWS-000000?style=for-the-badge&labelColor=000000&logo=amazonaws&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Google-Cloud-000000?style=for-the-badge&labelColor=000000&logo=googlecloud&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/PaperSpace-000000?style=for-the-badge&labelColor=000000&logo=paperspace&logoColor=DC1D47" />
+<img alt="AWS" src="https://img.shields.io/badge/AWS-000000?style=for-the-badge&labelColor=000000&logo=amazonaws&logoColor=DC1D47" />
+<img alt="Google Cloud" src="https://img.shields.io/badge/Google-Cloud-000000?style=for-the-badge&labelColor=000000&logo=googlecloud&logoColor=DC1D47" />
+<img alt="PaperSpace" src="https://img.shields.io/badge/PaperSpace-000000?style=for-the-badge&labelColor=000000&logo=paperspace&logoColor=DC1D47" />
 </div>
 
 <h3>🖥️ Hardware</h3>
 <div>
-<img src="https://img.shields.io/badge/Nvidia-Jetson-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Nvidia-GPU-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Raspberry-Pi-000000?style=for-the-badge&labelColor=000000&logo=raspberrypi&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Jetson_Orin_Nano_%2F_NX_%2F_AGX-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Jetson_Xavier_NX_%2F_AGX-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/RTX_GPUs-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Axelera_AIPU-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Coral_Edge_TPU-000000?style=for-the-badge&labelColor=000000&logo=google&logoColor=DC1D47" />
-<img src="https://img.shields.io/badge/Sony_IMX500-000000?style=for-the-badge&labelColor=000000&logo=sony&logoColor=DC1D47" />
+<img alt="Nvidia Jetson" src="https://img.shields.io/badge/Nvidia-Jetson-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
+<img alt="Nvidia GPU" src="https://img.shields.io/badge/Nvidia-GPU-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
+<img alt="Raspberry Pi" src="https://img.shields.io/badge/Raspberry-Pi-000000?style=for-the-badge&labelColor=000000&logo=raspberrypi&logoColor=DC1D47" />
+<img alt="Jetson Orin Nano / NX / AGX" src="https://img.shields.io/badge/Jetson_Orin_Nano_%2F_NX_%2F_AGX-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
+<img alt="Jetson Xavier NX / AGX" src="https://img.shields.io/badge/Jetson_Xavier_NX_%2F_AGX-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
+<img alt="RTX GPUs" src="https://img.shields.io/badge/RTX_GPUs-000000?style=for-the-badge&labelColor=000000&logo=nvidia&logoColor=DC1D47" />
+<img alt="Axelera AIPU" src="https://img.shields.io/badge/Axelera_AIPU-000000?style=for-the-badge&labelColor=000000&logo=python&logoColor=DC1D47" />
+<img alt="Coral Edge TPU" src="https://img.shields.io/badge/Coral_Edge_TPU-000000?style=for-the-badge&labelColor=000000&logo=google&logoColor=DC1D47" />
+<img alt="Sony IMX500" src="https://img.shields.io/badge/Sony_IMX500-000000?style=for-the-badge&labelColor=000000&logo=sony&logoColor=DC1D47" />
 </div>
 
 <h2>🎓 Certifications</h2>
