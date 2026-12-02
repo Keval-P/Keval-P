@@ -1,6 +1,8 @@
-<h1 align="center">Hi there 👋, Keval Pandya here</h1>
+<h1 align="center">Keval Pandya 👋 AI/ML Engineer</h1>
 
 <p align="center"><b>AI/ML Engineer · Computer Vision · GPU Inference · Edge AI · TensorRT · DeepStream · NVIDIA Jetson</b></p>
+
+<p align="center">Keval Pandya on the web: <a href="https://github.com/Keval-P">Keval-P</a> on GitHub · <a href="https://www.linkedin.com/in/keval-pandya-ai-ml-engineer">keval-pandya-ai-ml-engineer</a> on LinkedIn · <a href="https://ai.stackexchange.com/users/78733/keval-pandya">keval-pandya</a> on AI Stack Exchange · <a href="https://keval-p.github.io/">keval-p.github.io</a></p>
 
 <p align="center">
 <a href="https://keval-p.github.io/"><img alt="Keval Pandya portfolio" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&labelColor=000000&logo=githubpages&logoColor=DC1D47" /></a>
