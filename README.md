@@ -181,12 +181,12 @@ fine-tuning and LLM/RAG applications.</p>
 
 <p align="center">
 <a href="https://www.credly.com/badges/6a30cfb1-a8ab-4850-bcd2-903a5593a426/public_url"><img height="150" src="https://images.credly.com/images/01c81db8-c1f5-41f6-b0f8-ac22442f8fa1/image.png" alt="NVIDIA-Certified Associate: Generative AI LLMs badge, issued by NVIDIA to Keval Pandya" /></a>
+<a href="https://www.credential.net/930fa977-7ed2-475b-93ef-2c442c490d01"><img height="150" src="assets/tensorflow-developer-certificate.png" alt="TensorFlow Developer Certificate badge, issued by TensorFlow to Keval Pandya" /></a>
 </p>
 
 <p align="center">
 <a href="https://www.credly.com/badges/6a30cfb1-a8ab-4850-bcd2-903a5593a426/public_url"><img alt="NVIDIA-Certified Associate: Generative AI LLMs, 2026 to 2028" src="https://img.shields.io/badge/NVIDIA--Certified_Associate-Generative_AI_LLMs_%C2%B7_2026--2028-DC1D47?style=for-the-badge&labelColor=000000&logoColor=DC1D47&logo=nvidia" /></a>
 <a href="https://www.credential.net/930fa977-7ed2-475b-93ef-2c442c490d01"><img alt="TensorFlow Developer Certificate, 2024 to 2027" src="https://img.shields.io/badge/TensorFlow-Developer_Certificate_%C2%B7_2024--2027-DC1D47?style=for-the-badge&labelColor=000000&logoColor=DC1D47&logo=tensorflow" /></a>
-<a href="https://learn.nvidia.com/certificates?id=pOZRi5dQS4m48e0AQoC64g"><img alt="NVIDIA Deep Learning Institute certificate: Building Video AI Applications at the Edge on Jetson Nano, 2024" src="https://img.shields.io/badge/NVIDIA_DLI-Video_AI_at_the_Edge_on_Jetson_Nano_%C2%B7_2024-DC1D47?style=for-the-badge&labelColor=000000&logoColor=DC1D47&logo=nvidia" /></a>
 </p>
 
 <h2>🏅 Experience and community</h2>
