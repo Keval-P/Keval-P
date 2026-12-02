@@ -177,11 +177,22 @@ fine-tuning and LLM/RAG applications.</p>
 <img src="https://img.shields.io/badge/Coral_Edge_TPU-000000?style=for-the-badge&labelColor=000000&logo=google&logoColor=DC1D47" />
 </div>
 
-<h2>🏅 Experience, certifications and community</h2>
+<h2>🎓 Certifications</h2>
+
+<p align="center">
+<a href="https://www.credly.com/badges/6a30cfb1-a8ab-4850-bcd2-903a5593a426/public_url"><img height="150" src="https://images.credly.com/images/01c81db8-c1f5-41f6-b0f8-ac22442f8fa1/image.png" alt="NVIDIA-Certified Associate: Generative AI LLMs badge, issued by NVIDIA to Keval Pandya" /></a>
+</p>
+
+<p align="center">
+<a href="https://www.credly.com/badges/6a30cfb1-a8ab-4850-bcd2-903a5593a426/public_url"><img alt="NVIDIA-Certified Associate: Generative AI LLMs, 2026 to 2028" src="https://img.shields.io/badge/NVIDIA--Certified_Associate-Generative_AI_LLMs_%C2%B7_2026--2028-DC1D47?style=for-the-badge&labelColor=000000&logoColor=DC1D47&logo=nvidia" /></a>
+<a href="https://www.credential.net/930fa977-7ed2-475b-93ef-2c442c490d01"><img alt="TensorFlow Developer Certificate, 2024 to 2027" src="https://img.shields.io/badge/TensorFlow-Developer_Certificate_%C2%B7_2024--2027-DC1D47?style=for-the-badge&labelColor=000000&logoColor=DC1D47&logo=tensorflow" /></a>
+<a href="https://learn.nvidia.com/certificates?id=pOZRi5dQS4m48e0AQoC64g"><img alt="NVIDIA Deep Learning Institute certificate: Building Video AI Applications at the Edge on Jetson Nano, 2024" src="https://img.shields.io/badge/NVIDIA_DLI-Video_AI_at_the_Edge_on_Jetson_Nano_%C2%B7_2024-DC1D47?style=for-the-badge&labelColor=000000&logoColor=DC1D47&logo=nvidia" /></a>
+</p>
+
+<h2>🏅 Experience and community</h2>
 <ul>
   <li><b>AI/ML Engineer</b>, WebOccult Technologies Pvt. Ltd., Ahmedabad (Nov 2023 – present). The Visionary award, March 2026.</li>
-  <li>NVIDIA-Certified Associate: Generative AI and LLMs (NCA-GENL), 2026</li>
-  <li>TensorFlow Developer Certificate, 2024 · AI Programming with Python Nanodegree, Udacity, 2022</li>
+  <li>AI Programming with Python Nanodegree, Udacity, 2022</li>
   <li>B.E. in Information Technology, Shantilal Shah Engineering College, Bhavnagar (2019 – 2023)</li>
   <li><a href="https://ai.stackexchange.com/users/78733/keval-pandya">AI Stack Exchange</a>: <!--SE:START-->32 answers, 676 reputation<!--SE:END-->; ranked 10th by reputation on the site in 2024.</li>
   <li>Open source: <a href="https://github.com/samson-wang/cython_bbox/pull/14">samson-wang/cython_bbox#14</a>, making the package build on current NumPy.</li>
