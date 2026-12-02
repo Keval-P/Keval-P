@@ -13,10 +13,18 @@
 
 <h2>👋 About</h2>
 
-<p><b>Keval Pandya</b> is an AI/ML engineer in Ahmedabad, India, with 3 years of experience designing, developing and deploying
-production AI systems across computer vision, GPU inference and edge AI. I work end to end: model development, inference
-optimisation and real-time multi-camera systems with PyTorch, ONNX, TensorRT, PyCUDA, DeepStream and GStreamer, plus VLM
-fine-tuning and LLM/RAG applications.</p>
+<p>I am <b>Keval Pandya</b>, an AI/ML engineer in Ahmedabad, India, with 3 years of experience designing, developing and
+deploying production AI systems across computer vision, GPU inference and edge AI.</p>
+
+<p>I work end to end. I train and fine-tune models, convert them from PyTorch to ONNX, build TensorRT engines and ship them
+on RTX GPUs and NVIDIA Jetson. Most of my work is real-time multi-camera video analytics with DeepStream and GStreamer:
+detection, tracking, re-identification, OCR and face recognition.</p>
+
+<p>I care about speed that I can measure. I profile pipelines with Nsight and trtexec, keep frames on the GPU from decode
+to inference, and write CUDA pre- and post-processing with PyCUDA when the standard path is too slow.</p>
+
+<p>Beyond vision, I fine-tune vision-language models and build LLM and RAG services. I also contribute fixes to open-source
+projects such as Hugging Face Transformers, Netmiko and Aravis, and answer questions on AI Stack Exchange.</p>
 
 <h2>⚙️ What I do</h2>
 <ul>
