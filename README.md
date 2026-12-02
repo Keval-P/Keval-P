@@ -28,12 +28,12 @@ projects such as Hugging Face Transformers, Netmiko and Aravis, and answer quest
 
 <h2>⚙️ What I do</h2>
 <ul>
-  <li><b>Computer vision and edge AI, end to end.</b> Model training, PyTorch-to-ONNX conversion, TensorRT optimisation and hardware-specific rollout on RTX GPUs, NVIDIA Jetson, NPUs and Raspberry Pi.</li>
-  <li><b>GPU inference optimisation.</b> Profiling with Nsight Systems, Nsight Compute and trtexec; keeping frames on the GPU from NVDEC decode through pre- and post-processing; pinned memory, CUDA streams and preallocated GPU buffers to raise throughput and control VRAM.</li>
-  <li><b>Model and graph work.</b> ONNX graph changes (node fusion, operator simplification, dynamic-shape fixes), FP32/FP16 TensorRT engines, and accuracy checks against the FP32 baseline before deployment.</li>
-  <li><b>Multi-camera pipelines.</b> DeepStream and GStreamer pipelines with detection, tracking, re-identification, OCR and face recognition, in Python and C++.</li>
-  <li><b>Edge-to-cloud architecture.</b> Multi-camera inference and event processing with Docker, Kubernetes, NVIDIA GPU Operator, RabbitMQ, Kafka, Redis and MongoDB.</li>
-  <li><b>VLM and LLM systems.</b> Vision-language model fine-tuning with 4-bit quantisation (Unsloth), LLM/RAG services with FastAPI, Qdrant and FAISS, tracking with MLflow and W&amp;B.</li>
+  <li><b>Computer vision and edge AI, end to end.</b> I take a model from training to the device: I train and fine-tune it, convert it from PyTorch to ONNX, optimise it with TensorRT and roll it out on the target hardware, from RTX GPUs and NVIDIA Jetson to NPUs such as Sony IMX500, Coral Edge TPU and Axelera, and Raspberry Pi.</li>
+  <li><b>GPU inference optimisation.</b> I profile first, with Nsight Systems, Nsight Compute and trtexec, and then remove the slowest step. I keep frames on the GPU from NVDEC decode through pre- and post-processing, and I use pinned memory, CUDA streams and preallocated GPU buffers to raise throughput and keep VRAM under control.</li>
+  <li><b>Model and graph work.</b> I edit ONNX graphs by hand when an export does not convert cleanly: node fusion, operator simplification and dynamic-shape fixes. I build FP32 and FP16 TensorRT engines and check accuracy against the FP32 baseline before anything is deployed.</li>
+  <li><b>Multi-camera pipelines.</b> I build DeepStream and GStreamer pipelines in Python and C++ that run detection, tracking, re-identification, OCR and face recognition across many camera streams in real time.</li>
+  <li><b>Edge-to-cloud architecture.</b> I design the system around the model as well: multi-camera inference and event processing with Docker, Kubernetes and the NVIDIA GPU Operator, with RabbitMQ and Kafka for messaging and Redis and MongoDB for state and storage.</li>
+  <li><b>VLM and LLM systems.</b> I fine-tune vision-language models with 4-bit quantisation (Unsloth) and build LLM and RAG services with FastAPI, Qdrant and FAISS. I track experiments with MLflow and W&amp;B.</li>
 </ul>
 
 <h2>🧰 Skills</h2>
