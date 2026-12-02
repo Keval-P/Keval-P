@@ -13,18 +13,30 @@
 
 <h2>👋 About</h2>
 
-<p>I am <b>Keval Pandya</b>, an AI/ML engineer in Ahmedabad, India, with 3 years of experience designing, developing and
-deploying production AI systems across computer vision, GPU inference and edge AI.</p>
+<p>I am <b>Keval Pandya</b>, an AI/ML engineer at WebOccult Technologies in Ahmedabad, India. For the past 3 years I have
+designed, built and deployed production AI systems across computer vision, GPU inference and edge AI. My focus is the
+part that comes after training: making a model fast, accurate and stable on real hardware, with real cameras, all day.</p>
 
-<p>I work end to end. I train and fine-tune models, convert them from PyTorch to ONNX, build TensorRT engines and ship them
-on RTX GPUs and NVIDIA Jetson. Most of my work is real-time multi-camera video analytics with DeepStream and GStreamer:
-detection, tracking, re-identification, OCR and face recognition.</p>
+<p><b>I work end to end.</b> I train and fine-tune models, convert them from PyTorch to ONNX, fix the graph when an export
+does not convert cleanly, build FP32 and FP16 TensorRT engines and check their accuracy against the original model. Then I
+ship them on RTX GPUs, NVIDIA Jetson Orin and Xavier, and smaller edge devices such as Sony IMX500, Coral Edge TPU and
+Raspberry Pi.</p>
 
-<p>I care about speed that I can measure. I profile pipelines with Nsight and trtexec, keep frames on the GPU from decode
-to inference, and write CUDA pre- and post-processing with PyCUDA when the standard path is too slow.</p>
+<p><b>Most of my work is real-time, multi-camera video analytics.</b> I build DeepStream and GStreamer pipelines in Python
+and C++ that run detection, tracking, re-identification, OCR and face recognition on many streams at once, and I connect
+them to the rest of the system with Docker, Kubernetes, RabbitMQ, Kafka, Redis and MongoDB.</p>
 
-<p>Beyond vision, I fine-tune vision-language models and build LLM and RAG services. I also contribute fixes to open-source
-projects such as Hugging Face Transformers, Netmiko and Aravis, and answer questions on AI Stack Exchange.</p>
+<p><b>I care about speed that I can measure.</b> I profile with Nsight Systems, Nsight Compute and trtexec before I change
+anything. I keep frames on the GPU from hardware decode to inference, write CUDA pre- and post-processing with PyCUDA when
+the standard path is too slow, and use pinned memory, CUDA streams and preallocated buffers to raise throughput and keep
+VRAM under control.</p>
+
+<p><b>Beyond vision,</b> I fine-tune vision-language models with 4-bit quantisation and build LLM and RAG services with
+FastAPI, Qdrant and vLLM. I hold the NVIDIA-Certified Associate: Generative AI LLMs certification and the TensorFlow
+Developer Certificate.</p>
+
+<p><b>I give back to the community.</b> I contribute fixes to open-source projects such as Hugging Face Transformers,
+Netmiko and Aravis, and I answer questions on AI Stack Exchange, where I ranked 10th by reputation in 2024.</p>
 
 <h2>⚙️ What I do</h2>
 <ul>
