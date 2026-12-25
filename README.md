@@ -34,8 +34,8 @@ the standard path is too slow, and use pinned memory, CUDA streams and prealloca
 VRAM under control.</p>
 
 <p><b>Beyond vision,</b> I fine-tune vision-language models with 4-bit quantisation and build LLM and RAG services with
-FastAPI, Qdrant and vLLM. I hold the NVIDIA-Certified Associate: Generative AI LLMs certification and the TensorFlow
-Developer Certificate.</p>
+FastAPI, Qdrant and vLLM. I hold two NVIDIA-Certified Associate certifications, AI Infrastructure and Operations and
+Generative AI LLMs, and the TensorFlow Developer Certificate.</p>
 
 <p><b>I give back to the community.</b> I contribute fixes to open-source projects such as Hugging Face Transformers,
 Ultralytics, Netmiko and Aravis, and I answer questions on AI Stack Exchange, where I ranked 10th by reputation in 2024.</p>
@@ -205,11 +205,13 @@ Ultralytics, Netmiko and Aravis, and I answer questions on AI Stack Exchange, wh
 <h2>🎓 Certifications</h2>
 
 <p align="center">
+<a href="https://credential.nvidia.com/30f0fac0-2848-40f1-8ae3-ea1eaa295bbf"><img height="150" src="assets/nvidia-nca-aiio.png" alt="NVIDIA-Certified Associate: AI Infrastructure and Operations badge, issued by NVIDIA to Keval Pandya" /></a>
 <a href="https://www.credly.com/badges/6a30cfb1-a8ab-4850-bcd2-903a5593a426/public_url"><img height="150" src="https://images.credly.com/images/01c81db8-c1f5-41f6-b0f8-ac22442f8fa1/image.png" alt="NVIDIA-Certified Associate: Generative AI LLMs badge, issued by NVIDIA to Keval Pandya" /></a>
 <a href="https://www.credential.net/930fa977-7ed2-475b-93ef-2c442c490d01"><img height="150" src="assets/tensorflow-developer-certificate.png" alt="TensorFlow Developer Certificate badge, issued by TensorFlow to Keval Pandya" /></a>
 </p>
 
 <p align="center">
+<a href="https://credential.nvidia.com/30f0fac0-2848-40f1-8ae3-ea1eaa295bbf"><img alt="NVIDIA-Certified Associate: AI Infrastructure and Operations, 2026 to 2028" src="https://img.shields.io/badge/NVIDIA--Certified_Associate-AI_Infrastructure_and_Operations_%C2%B7_2026--2028-DC1D47?style=for-the-badge&labelColor=000000&logoColor=DC1D47&logo=nvidia" /></a>
 <a href="https://www.credly.com/badges/6a30cfb1-a8ab-4850-bcd2-903a5593a426/public_url"><img alt="NVIDIA-Certified Associate: Generative AI LLMs, 2026 to 2028" src="https://img.shields.io/badge/NVIDIA--Certified_Associate-Generative_AI_LLMs_%C2%B7_2026--2028-DC1D47?style=for-the-badge&labelColor=000000&logoColor=DC1D47&logo=nvidia" /></a>
 <a href="https://www.credential.net/930fa977-7ed2-475b-93ef-2c442c490d01"><img alt="TensorFlow Developer Certificate, 2024 to 2027" src="https://img.shields.io/badge/TensorFlow-Developer_Certificate_%C2%B7_2024--2027-DC1D47?style=for-the-badge&labelColor=000000&logoColor=DC1D47&logo=tensorflow" /></a>
 </p>
@@ -220,8 +222,8 @@ Ultralytics, Netmiko and Aravis, and I answer questions on AI Stack Exchange, wh
   <li>AI Programming with Python Nanodegree, Udacity, 2022</li>
   <li>B.E. in Information Technology, Shantilal Shah Engineering College, Bhavnagar (2019 – 2023)</li>
   <li><a href="https://ai.stackexchange.com/users/78733/keval-pandya">AI Stack Exchange</a>: <!--SE:START-->32 answers, 676 reputation<!--SE:END-->; ranked 10th by reputation on the site in 2024.</li>
-  <li>Ultralytics YOLO contributor: <a href="https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">5 merged pull requests</a>, including <a href="https://github.com/ultralytics/ultralytics/pull/27509">#27509</a>, which makes non-maximum suppression about 10% faster on GPU, <a href="https://github.com/ultralytics/ultralytics/pull/27541">#27541</a>, which makes semantic segmentation <code>predict()</code> 1.3 to 1.56x faster on x86 CPUs, and <a href="https://github.com/ultralytics/ultralytics/pull/27543">#27543</a>, which makes rotated NMS 1.3 to 1.7x faster and the train/val preprocess 1.5 to 2x faster on x86.</li>
-  <li>Open source: <!--OSS:START-->39 merged pull requests in 20 projects, including <a href="https://github.com/huggingface/transformers/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">huggingface/transformers</a>, <a href="https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">ultralytics/ultralytics</a>, <a href="https://github.com/onnx/onnx/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">onnx/onnx</a>, <a href="https://github.com/NVIDIA/TensorRT/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">NVIDIA/TensorRT</a>, <a href="https://github.com/CVHub520/X-AnyLabeling/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">CVHub520/X-AnyLabeling</a>, <a href="https://github.com/roboflow/rf-detr/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">roboflow/rf-detr</a><!--OSS:END-->.</li>
+  <li>Ultralytics YOLO contributor: <a href="https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">11 merged pull requests</a>, including <a href="https://github.com/ultralytics/ultralytics/pull/27509">#27509</a>, which makes non-maximum suppression about 10% faster on GPU, <a href="https://github.com/ultralytics/ultralytics/pull/27541">#27541</a>, which makes semantic segmentation <code>predict()</code> 1.3 to 1.56x faster on x86 CPUs, and <a href="https://github.com/ultralytics/ultralytics/pull/27543">#27543</a>, which makes rotated NMS 1.3 to 1.7x faster and the train/val preprocess 1.5 to 2x faster on x86, and <a href="https://github.com/ultralytics/ultralytics/pull/27902">#27902</a>, which lets TensorRT fuse YOLO12 area attention into its MHA kernel, making FP16 engines 8 to 9% faster with the same mAP.</li>
+  <li>Open source: <!--OSS:START-->41 merged pull requests in 21 projects, including <a href="https://github.com/huggingface/transformers/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">huggingface/transformers</a>, <a href="https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">ultralytics/ultralytics</a>, <a href="https://github.com/onnx/onnx/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">onnx/onnx</a>, <a href="https://github.com/NVIDIA/TensorRT/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">NVIDIA/TensorRT</a>, <a href="https://github.com/CVHub520/X-AnyLabeling/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">CVHub520/X-AnyLabeling</a>, <a href="https://github.com/roboflow/rf-detr/pulls?q=is%3Apr+is%3Amerged+author%3AKeval-P">roboflow/rf-detr</a><!--OSS:END-->.</li>
 </ul>
 
 <h2>📈 GitHub stats</h2>
@@ -231,4 +233,4 @@ Ultralytics, Netmiko and Aravis, and I answer questions on AI Stack Exchange, wh
 </p>
 
 <p align="center"><a href="https://github.com/Keval-P/Keval-P/actions/workflows/profile.yml"><img src="https://github.com/Keval-P/Keval-P/actions/workflows/profile.yml/badge.svg" alt="Profile CI" /></a></p>
-<p align="center">⏰ <!--UPDATED:START-->Updated on Mon, 21 Dec 2026<!--UPDATED:END--></p>
+<p align="center">⏰ <!--UPDATED:START-->Updated on Fri, 25 Dec 2026<!--UPDATED:END--></p>
